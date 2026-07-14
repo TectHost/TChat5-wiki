@@ -1,0 +1,27 @@
+---
+description: 'Configuration file: modules/chatbridge.yml'
+icon: file
+---
+
+# Default configuration
+
+```yaml
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                             TChat                            ║
+# ║                      tect.host | by Alex                     ║
+# ║                                                              ║
+# ║                        chatbridge.yml                        ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# DON'T TOUCH THIS!
+config-version: 0
+
+bridges:
+  bridge1:
+    - "world"
+    - "world_nether"
+  # bridge2:
+  #   - "survival"
+  #   - "survival_nether"
+  #   - "survival_the_end"
+```

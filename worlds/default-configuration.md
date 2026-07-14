@@ -1,0 +1,42 @@
+---
+description: 'Configuration file: modules/worlds.yml'
+icon: file
+---
+
+# Default configuration
+
+```yaml
+# ╔══════════════════════════════════════════════════════════════╗
+# ║                             TChat                            ║
+# ║                      tect.host | by Alex                     ║
+# ║                                                              ║
+# ║                          worlds.yml                          ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# DON'T TOUCH THIS!
+config-version: 0
+
+worlds:
+
+  world:
+    chat-enabled: true
+    chat-radius:
+      radius: 0
+      bypass:
+        char: "!"
+
+  world_nether:
+    chat-enabled: true
+    chat-radius:
+      radius: 0
+      bypass:
+        char: "!"
+
+  world_the_end:
+    chat-enabled: true
+    chat-radius:
+      radius: 0
+      bypass:
+        char: "!"
+
+```
